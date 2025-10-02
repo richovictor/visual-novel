@@ -1,0 +1,30 @@
+[background arg="res://asset/bg.png" fade="0.2"]
+Ellya_character: terimakasih Dewi, aku selalu bersyukur mempunyai sahabat sepertimu, kedepannya aku pasti bakal sering ngabarin kamu. Samain jadwal kita yuk biar ada waktu buat kita ketemuan?
+update Ellya_character (EllyaHitam) right
+Dewi: Aku juga Ell, kamu sudah aku anggep seperti adik kandungku sendiri. Baiklah, yuk!
+join Dewi left [mirrored="true"]
+Dewi: kamu sadar ga si? Ga kerasa kita udah melewati banyak hal bersama
+join Dewi (Dewi_hitam) left [mirrored="true"]
+join Ellya_character (Faceless) right
+Ellya_character: iyaa jugaa, banyak banget hal yang bikin aku takut tapi kamu selalu ada buat nenangin aku. Maaf ya belakangan ini aku sangat sibuk, sampai-sampai chatmu ngga ku bales, sulit untuk bertemu.
+update Ellya_character (EllyaHitam) right
+update Dewi (Dewi) left [mirrored="true"]
+Dewi: aku bisa memahaminya kok, tentu saja ada hal yang harus kamu prioritaskan bukan?
+update Ellya_character (Faceless) right
+update Dewi (Dewi_hitam) left
+update Dewi (Dewi) left
+leave Ellya_character
+leave Dewi
+Mereka pun berpelukan, dan keduanya merasakan persahabatan yang menguat. Dari cerita diatas, manakah ekspresi yang cocok untuk Ellya
+- Cinta
+	join Ellya_character (EllyaCinta) center
+	Jawaban Anda Benar !, Anda bisa melanjutkan permainan ini
+- Terkejut
+	join Ellya_character (ElyaKaget) center
+	jawaban anda salah \:(, silahkan ulangi lagi
+- Marah
+	join Ellya_character (ElyaKaget) center
+	jawaban anda salah \:(, silahkan ulangi lagi
+- Sedih
+	join Ellya_character (ElyaSedih) center
+	jawaban anda salah \:(, silahkan ulangi lagi

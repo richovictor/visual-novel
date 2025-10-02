@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://crnyuj2qpoyov"]
+
+[ext_resource type="AudioStream" uid="uid://dcj55x6vmpybf" path="res://asset/AdhesiveWombat - Night Shade.mp3" id="1_2q4y6"]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer"]
+stream = ExtResource("1_2q4y6")
+volume_db = -20.0
+autoplay = true

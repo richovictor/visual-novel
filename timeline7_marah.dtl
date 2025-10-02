@@ -1,0 +1,30 @@
+[background arg="res://asset/bgdialog.png" fade="0.0"]
+join Ellya_character right
+Ellya_character (Faceless): bro, kalau main basket bisa santai aja ga? yang sportif dong jangan main kasar
+join character_cowo (ori) left [mirrored="true"]
+update Ellya_character (EllyaHitam)
+character_cowo: maaf Ell, aku gak sengaja.., niatku mau block area shooting, tapi kamu terlalu lincah jadi terpaksa aku dorong 
+update character_cowo (ireng)
+update Ellya_character (Faceless)
+Ellya_character: kalau mau menang ga harus ngerugiin orang lain dong, jangan diulangi lagi yaa
+leave character_cowo
+leave Ellya_character
+Berdasarkan dialog diatas, perasaan apa yang dialami oleh Ellya atas kejadian tersebut?
+- Marah
+	join Ellya_character (ElyaMarah) center
+	Ellya menasehati Dika atas permainannya yang tidak sportif. Jenis emosi yang tepat untuk menggambarkan kejadian diatas adalah marah
+	if {point} == 7:
+		set {point} += 1
+		join Ellya_character (ElyaKaget) center
+- Sedih
+	join Ellya_character (ElyaSedih) center
+	Jenis emosi yang anda pilih kurang tepat. Simak penjelasan dialog dengan cermat!
+	jump 
+- Cinta
+	join Ellya_character (EllyaCinta) center
+	Jenis emosi yang anda pilih kurang tepat. Simak penjelasan dialog dengan cermat!
+	jump 
+- Takut
+	join Ellya_character (ElyaTakut) center
+	Jenis emosi yang anda pilih kurang tepat. Simak penjelasan dialog dengan cermat!
+	jump 

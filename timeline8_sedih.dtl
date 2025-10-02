@@ -1,0 +1,32 @@
+[background arg="res://asset/bgdialog.png" fade="0.0"]
+join Ellya_character (Faceless) left [mirrored="true"]
+Ellya_character: Mimpiku buat diterima universitas favorit ga kesampaian, semuanya ngga sesuai rencana.
+join Dewi (Dewi) right
+update Ellya_character (EllyaHitam)
+Dewi: Tenang Ell, ngga diterima di universitas favorit bukan akhir dari segalanya kok, masih banyak jalan menuju roma, pasti ada rencana Tuhan yang lebih indah buat kamu nantinya
+update Ellya_character (Faceless)
+update Dewi (Dewi_hitam)
+Ellya_character: sempet kepikiran gatau harus gimana lagi, terimakasih Dew kamu sudah memberikan aku harapan yang baru buat bangkit lagi.
+leave Ellya_character
+leave Dewi
+Perasaan apa yang tepat untuk menggambarkan suasana dialog tersebut?
+- Jengkel
+	join Ellya_character (EllyaJijik) center
+	Jenis emosi yang anda pilih kurang tepat. Simak penjelasan dialog dengan cermat!
+	jump 
+- Terkejut
+	join Ellya_character (EllyaJijik) center
+	Jenis emosi yang anda pilih kurang tepat. Simak penjelasan dialog dengan cermat!
+	jump 
+- Sedih
+	join Ellya_character (ElyaSedih) center
+	Pilihan jawaban anda Benar. Jenis emosi yang terpancarkan dari suasana dialog tersebut adalah sedih dikarenakan Ellya tidak berhasil lolos ke Universitas impiannya
+	leave --All--
+	[style name="ending"]
+	Selamat Anda sudah melalui semua level untuk mengenal emosi, mari belajar peka pada emosi kita dan emosi orang lain.
+	if {point} == 8:
+		set {point} += 1
+- Senang
+	join Ellya_character (ElyaSenang) center
+	Jenis emosi yang anda pilih kurang tepat. Simak penjelasan dialog dengan cermat!
+	jump 

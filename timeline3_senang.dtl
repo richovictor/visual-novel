@@ -1,0 +1,32 @@
+[background arg="res://asset/bgdialog.png" fade="0.0"]
+join Ellya_character (EllyaSenangrev) left [mirrored="true"]
+Ellya_character: Ciee, yang abis juara 2 lomba futsal di Kampus, selamat yaa!
+join character_cowo (ori) right
+update Ellya_character (EllyaHitam)
+character_cowo: Terimakasih banyak Ell, hasil ini juga karena kerja keras latihan kami apalagi dengan support dan dukungan kalian di tribun penonton. Sebagai bentuk terimakasih, ikut ke kantin yuk, aku yang traktir
+update character_cowo (ireng)
+update Ellya_character (EllyaSenangrev)
+Ellya_character: wahh, dengan senang hati sih, ayok!
+update character_cowo (ori)
+update Ellya_character (EllyaSenangrev)
+character_cowo: yukk!
+leave character_cowo
+leave Ellya_character
+berdasarkan dialog dari kedua karakter sebelumnya, kategori emosi apa yang tepat untuk menggambarkan suasana pembicaraan tersebut?
+- Marah
+	join Ellya_character (ElyaMarah) center
+	Jenis emosi yang anda pilih kurang tepat. Simak penjelasan dialog dengan cermat!
+	jump 
+- Sedih
+	join Ellya_character (ElyaSedih) center
+	Jenis emosi yang anda pilih kurang tepat. Simak penjelasan dialog dengan cermat!
+	jump 
+- Senang
+	join character_cowo (ori) center
+	Jawaban yang anda pilih Benar. Jenis emosi yang terdapat di dalam pembicaraan tersebut adalah ekspresi senang.
+	if {point} == 3:
+		set {point} += 1
+- Terkejut
+	join Ellya_character (ElyaKaget) center
+	Jenis emosi yang anda pilih kurang tepat. Simak penjelasan dialog dengan cermat!
+	jump 

@@ -1,0 +1,29 @@
+[background arg="res://asset/bgdialog.png" fade="0.0"]
+join Ellya_character (Faceless) left [mirrored="true"]
+Ellya_character: Nggak nyangka banget kamu bisa tega nglakuin hal kayak gitu ke aku.
+join Dewi (Dewi) right
+update Ellya_character (EllyaHitam)
+Dewi: Maaf Ell, aku nggak sengaja. Ngga ada maksud apa-apa juga.
+update Dewi (Dewi_hitam)
+update Ellya_character (Faceless)
+Ellya_character: Nggak sengaja? Dengan masih nglakuinnya berulang kali? Kata kata itu udah nggak berlaku lagi buat aku Dew!
+leave Dewi
+leave Ellya_character
+Dari cerita diatas, kategori emosi manakah yang tepat untuk Ellya?
+- Takut
+	join Ellya_character (ElyaTakut) center
+	Jenis emosi yang anda pilih kurang tepat. Simak penjelasan dialog dengan cermat!
+	jump 
+- Senang
+	join Ellya_character (ElyaSenang) center
+	Jenis emosi yang anda pilih kurang tepat. Simak penjelasan dialog dengan cermat!
+	jump 
+- Marah
+	join Ellya_character (ElyaMarah) center
+	Jenis emosi yang anda pilih kurang tepat. Simak penjelasan dialog dengan cermat!
+	jump 
+- Jengkel
+	join Ellya_character (EllyaJijik) center
+	Jenis emosi yang terdapat dalam dialog sebelumnya adalah perasaan jengkel. Jawaban anda Benar.
+	if {point} == 4:
+		set {point} += 1

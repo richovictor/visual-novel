@@ -1,0 +1,128 @@
+{
+"@path": "res://addons/dialogic/Resources/character.gd",
+"@subpath": NodePath(""),
+"_translation_id": "",
+"color": Color(1, 1, 1, 1),
+"custom_info": {
+"sound_mood_default": "",
+"sound_moods": {},
+"style": ""
+},
+"default_portrait": "Faceless",
+"description": "",
+"display_name": "Ellya",
+"mirror": false,
+"nicknames": [""],
+"offset": Vector2(0, 0),
+"portraits": {
+"EllyaCinta": {
+"export_overrides": {
+"image": "\"res://character/2. Cinta.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"EllyaHitam": {
+"export_overrides": {
+"image": "\"res://character/Cewe 2 Faceless Hitam.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"EllyaJijik": {
+"export_overrides": {
+"image": "\"res://character/2. Jijik.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"EllyaSenangrev": {
+"export_overrides": {
+"image": "\"res://character/2._Senang_revisi.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"EllyaTerkejut": {
+"export_overrides": {
+"image": "\"res://character/2._Kaget_revisi.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"ElyaKaget": {
+"export_overrides": {
+"image": "\"res://character/2. Kaget.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"ElyaMalu": {
+"export_overrides": {
+"image": "\"res://character/2. Malu.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"ElyaMarah": {
+"export_overrides": {
+"image": "\"res://character/2. Marah.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"ElyaSedih": {
+"export_overrides": {
+"image": "\"res://character/2. Sedih.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"ElyaSenang": {
+"export_overrides": {
+"image": "\"res://character/2. Senang.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"ElyaTakut": {
+"export_overrides": {
+"image": "\"res://character/2. Takut.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Faceless": {
+"export_overrides": {
+"image": "\"res://ellya.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+}
+},
+"scale": 1.0
+}

@@ -1,0 +1,35 @@
+[background arg="res://asset/bgdialog.png" fade="0.1"]
+join Dewi left [animation="Fade In Down" mirrored="true"]
+Dewi: Kamu dah denger kabarnya si Andi belum?
+update Dewi (Dewi_hitam)
+join Ellya_character (Faceless) right
+Ellya_character: Emangnya kenapa si Andi?
+update Dewi (Dewi)
+update Ellya_character (EllyaHitam) right
+Dewi: Dia barusan kecelakaan tunggal, setelah pulang dari gunung bromo.
+update Dewi (Dewi_hitam)
+update Ellya_character (Faceless) right
+Ellya_character: Hah? Serius? Ga bercanda kan? Terus sekarang dia dibawa ke rumah sakit mana?
+update Dewi (Dewi)
+update Ellya_character (EllyaHitam)
+Dewi: Serius Ell, ngapain juga gua bohong? Info terakhir dari orang tuanya si dibawa ke rumah sakit umum daerah Malang. Gua kabarin temen-temen yang lainnya. Ntar gua nyusul
+Ekspresi apa yang tepat untuk menggambarkan situasi tersebut?
+leave Dewi
+leave Ellya_character
+- Jengkel
+	join Ellya_character (EllyaJijik) center
+	Jenis emosi yang anda pilih kurang tepat. Simak penjelasan dialog dengan cermat!
+	jump 
+- Takut
+	join Ellya_character (ElyaTakut) center
+	Jenis emosi yang anda pilih kurang tepat. Simak penjelasan dialog dengan cermat!
+	jump 
+- Malu
+	join Ellya_character (ElyaMalu) center
+	Jenis emosi yang anda pilih kurang tepat. Simak penjelasan dialog dengan cermat!
+	jump 
+- Terkejut
+	join Ellya_character (EllyaTerkejut) center
+	Jawaban yang anda pilih Benar. Dialog tersebut menggambarkan salah satu jenis emosi yakni terkejut.
+	if {point} == 2:
+	set {point} += 1

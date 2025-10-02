@@ -1,0 +1,31 @@
+[background arg="res://asset/bgdialog.png" fade="0.0"]
+join character_cowo (ori) left [mirrored="true"]
+character_cowo: Gimana persiapan buat tampil solo gitar besok Ell?
+update character_cowo (ireng)
+join Ellya_character (Faceless) right
+Ellya_character: Alhamdullilah lancar aja si, cuman aku khawatir kalau di hari H nanti ada kesalahan dari faktor eksternal yang tak terduga
+update character_cowo (ori)
+update Ellya_character (EllyaHitam)
+character_cowo: Berdoa aja, biar semuanya dilancarkan, yang penting besok tampil maksimal
+update character_cowo (ireng)
+update Ellya_character (Faceless)
+Ellya_character: Terimakasih udah nenangin kekhawatiranku
+leave character_cowo
+leave Ellya_character
+Kategori emosi mana yang tepat untuk menggambarkan situasi diatas?
+- Senang
+	join Ellya_character (ElyaSenang) center
+	Jenis emosi yang anda pilih kurang tepat. Simak penjelasan dialog dengan cermat!
+	jump 
+- Takut
+	join Ellya_character (ElyaTakut) center
+	Pilihan jawaban anda tepat, rasa takut Ellya terlihat dari rasa khawatir yang dialaminya.
+	if {point} == 5:
+		set {point} += 1
+- Cinta
+	join Ellya_character (EllyaCinta) center
+	Jenis emosi yang anda pilih kurang tepat. Simak penjelasan dialog dengan cermat!
+	jump 
+- Terkejut
+	Jenis emosi yang anda pilih kurang tepat. Simak penjelasan dialog dengan cermat!
+	jump 

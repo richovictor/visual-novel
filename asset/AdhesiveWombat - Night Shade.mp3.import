@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dcj55x6vmpybf"
+path="res://.godot/imported/AdhesiveWombat - Night Shade.mp3-247a6ad305585cc4616b28f1c0e20b2e.mp3str"
+
+[deps]
+
+source_file="res://asset/AdhesiveWombat - Night Shade.mp3"
+dest_files=["res://.godot/imported/AdhesiveWombat - Night Shade.mp3-247a6ad305585cc4616b28f1c0e20b2e.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

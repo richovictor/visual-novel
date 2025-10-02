@@ -1,0 +1,68 @@
+[gd_scene load_steps=6 format=3 uid="uid://b0kkc5nelwdei"]
+
+[ext_resource type="Texture2D" uid="uid://7ffrgu0ug2un" path="res://asset/bg.png" id="1_snbao"]
+[ext_resource type="Texture2D" uid="uid://bu6uermh7xrqi" path="res://asset/close.png" id="2_nm7y8"]
+[ext_resource type="Script" path="res://howtoplayclose.gd" id="3_4aulf"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6xtai"]
+bg_color = Color(0.788235, 1, 1, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.0522843, 0.193248, 0.164744, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_he51k"]
+line_spacing = 20.0
+font_size = 20
+
+[node name="Instruction" type="Node2D"]
+
+[node name="TextureRect" type="TextureRect" parent="."]
+modulate = Color(0.347817, 0.347817, 0.347817, 1)
+offset_right = 1275.76
+offset_bottom = 730.0
+texture = ExtResource("1_snbao")
+
+[node name="Panel" type="Panel" parent="TextureRect"]
+layout_mode = 0
+offset_left = 160.0
+offset_top = 80.0
+offset_right = 1005.0
+offset_bottom = 575.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_6xtai")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="TextureRect/Panel"]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 5.0
+offset_right = 840.0
+offset_bottom = 490.0
+
+[node name="Label" type="Label" parent="TextureRect/Panel/ScrollContainer"]
+modulate = Color(0, 0, 0, 1)
+custom_minimum_size = Vector2(834.99, 484.78)
+layout_mode = 2
+text = "
+!! PANDUAN BERMAIN GAME VISUAL NOVEL GODOT !!
+
+1. SIMAK DENGAN BAIK PERCAKAPAN TIAP KARAKTER 
+2. PILIH OPSI JAWABAN YANG MENURUT ANDA BENAR BERDASARKAN DIALOG YANG TELAH ANDA SIMAK
+3. PEMAIN AKAN MENDAPATKAN PENJELASAN UNTUK TIAP JAWABAN YANG DIPILIH
+4. JIKA JAWABAN YANG DIPILIH BENAR, MAKA PEMAIN AKAN MELANGKAH KE LEVEL SELANJUTNYA
+5. JEJAK LEVEL PEMAIN AKAN TERSIMPAN SECARA OTOMATIS
+6. SELAMAT BELAJAR DAN BERMAIN "
+label_settings = SubResource("LabelSettings_he51k")
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Button" type="Button" parent="TextureRect/Panel"]
+layout_mode = 0
+offset_left = 818.33
+offset_top = -23.305
+offset_right = 1326.33
+offset_bottom = 484.695
+scale = Vector2(0.095, 0.095)
+icon = ExtResource("2_nm7y8")
+flat = true
+script = ExtResource("3_4aulf")

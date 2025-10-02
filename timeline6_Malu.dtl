@@ -1,0 +1,31 @@
+[background arg="res://asset/bgdialog.png" fade="0.0"]
+join character_cowo (ori) left [mirrored="true"]
+character_cowo: Inget ga, dulu waktu SD pertama kali bisa naik sepeda pancal dengan pedenya kamu kayuh kenceng banget, tau-tau ehh  hampir terperosok ke sungai
+update character_cowo (ireng)
+join Ellya_character (Faceless) right
+Ellya_character: heh, jangan diingetin lagi Dik, kok bisa masih inget sih? padahal kejadiannya sudah lama banget loh.., jangan buka-buka aib lagi
+update character_cowo (ori)
+update Ellya_character (EllyaHitam)
+character_cowo: hahaha, tapi lucu kok, jadi ada kenangan yang kita lewati bersama waktu masih kecil
+update character_cowo (ireng)
+update Ellya_character (Faceless)
+Ellya_character: lain kali ceritanya jangan keras-keras, biar kita aja yang tau, hehehe
+leave --All-- [animation="Fade Out"]
+Dari cerita di atas, manakah ekspresi yang cocok untuk Ellya?
+- Marah
+	join Ellya_character (ElyaMarah) center
+	Jenis emosi yang anda pilih kurang tepat. Simak penjelasan dialog dengan cermat!
+	jump 
+- Malu
+	join Ellya_character (ElyaMalu) center
+	Pilihan jawaban anda Benar. Ellya merasa malu dengan kejadian masa lalu yang dialaminya
+	if {point} == 6:
+		set {point} += 1
+- Sedih
+	join Ellya_character (ElyaSedih) center
+	Jenis emosi yang anda pilih kurang tepat. Simak penjelasan dialog dengan cermat!
+	jump 
+- Jengkel
+	join Ellya_character (EllyaJijik) center
+	Jenis emosi yang anda pilih kurang tepat. Simak penjelasan dialog dengan cermat!
+	jump 

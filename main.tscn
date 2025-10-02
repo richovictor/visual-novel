@@ -1,0 +1,38 @@
+[gd_scene load_steps=7 format=3 uid="uid://bktqhusmj3lvc"]
+
+[ext_resource type="Texture2D" uid="uid://7ffrgu0ug2un" path="res://asset/bg.png" id="1_1y15r"]
+[ext_resource type="Script" path="res://button.gd" id="1_h75d1"]
+[ext_resource type="Script" path="res://main.gd" id="1_mhfox"]
+[ext_resource type="Script" path="res://how_to_play.gd" id="3_d1tp5"]
+[ext_resource type="Texture2D" uid="uid://egvr4p577nvq" path="res://asset/play.png" id="3_rf16m"]
+[ext_resource type="Texture2D" uid="uid://b0bw47msq7gkr" path="res://asset/how to play.png" id="5_q1ca1"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_mhfox")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+offset_right = 1275.76
+offset_bottom = 730.0
+texture = ExtResource("1_1y15r")
+
+[node name="Select Chapter" type="Button" parent="."]
+offset_left = 423.0
+offset_top = 325.0
+offset_right = 1097.0
+offset_bottom = 708.0
+scale = Vector2(0.55, 0.55)
+icon = ExtResource("3_rf16m")
+flat = true
+script = ExtResource("1_h75d1")
+
+[node name="HowToPlay" type="Button" parent="."]
+offset_left = 407.0
+offset_top = 82.0
+offset_right = 1081.0
+offset_bottom = 465.0
+scale = Vector2(0.595, 0.595)
+size_flags_horizontal = 4
+size_flags_vertical = 4
+icon = ExtResource("5_q1ca1")
+flat = true
+script = ExtResource("3_d1tp5")

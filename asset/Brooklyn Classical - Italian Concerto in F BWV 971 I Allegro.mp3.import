@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bky8a2jbtdww7"
+path="res://.godot/imported/Brooklyn Classical - Italian Concerto in F BWV 971 I Allegro.mp3-4514e6715e008215c6b5f8041d585898.mp3str"
+
+[deps]
+
+source_file="res://asset/Brooklyn Classical - Italian Concerto in F BWV 971 I Allegro.mp3"
+dest_files=["res://.godot/imported/Brooklyn Classical - Italian Concerto in F BWV 971 I Allegro.mp3-4514e6715e008215c6b5f8041d585898.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,20 @@
+[gd_scene load_steps=2 format=3 uid="uid://draeqh8e7kgye"]
+
+[ext_resource type="Script" path="res://button_ending.gd" id="1_y0x1e"]
+
+[node name="Ending" type="Node2D"]
+
+[node name="Label" type="Label" parent="."]
+offset_left = 391.0
+offset_top = 284.0
+offset_right = 736.0
+offset_bottom = 307.0
+text = "TERIMAKASIH SUDAH MEMAINKAN GAME INI"
+
+[node name="Button" type="Button" parent="."]
+offset_left = 536.0
+offset_top = 505.0
+offset_right = 604.0
+offset_bottom = 536.0
+text = "SELESAI"
+script = ExtResource("1_y0x1e")
